@@ -68,22 +68,6 @@ export const LandingPage = () => {
                 Manfaat
               </a>
             </li>
-            <li>
-              <a href="#" onClick={(e) => {
-                e.preventDefault();
-                scrollToSection('privasi');
-              }}>
-                Privasi
-              </a>
-            </li>
-            <li>
-              <a href="#" onClick={(e) => {
-                e.preventDefault();
-                scrollToSection('faq');
-              }}>
-                FAQ
-              </a>
-            </li>
             {isAuthenticated ? (
               <>
                 <li>
@@ -123,16 +107,16 @@ export const LandingPage = () => {
               </p>
               <div className="hero-buttons">
                 <button className="btn-primary btn-large" onClick={handleStartPrediction}>
-                  🚀 Mulai Sekarang
+                  Mulai Sekarang
                 </button>
                 <button 
                   className="btn-secondary btn-large"
                   onClick={() => scrollToSection('cara-kerja')}
                 >
-                  📚 Pelajari Lebih Lanjut
+                  Pelajari Lebih Lanjut
                 </button>
               </div>
-              <p className="hero-trust">✨ Dipercaya oleh ribuan pengguna • Akurat hingga 95%</p>
+              <p className="hero-trust">Akurat hingga 95%</p>
             </div>
             <div className="hero-visual">
             </div>
@@ -149,12 +133,8 @@ export const LandingPage = () => {
               <p className="stat-label">Akurasi Prediksi</p>
             </div>
             <div className="stat-card">
-              <h3 className="stat-number">&lt;2s</h3>
+              <h3 className="stat-number">&lt;5s</h3>
               <p className="stat-label">Hasil Instan</p>
-            </div>
-            <div className="stat-card">
-              <h3 className="stat-number">10K+</h3>
-              <p className="stat-label">Pengguna Aktif</p>
             </div>
             <div className="stat-card">
               <h3 className="stat-number">24/7</h3>
@@ -174,27 +154,27 @@ export const LandingPage = () => {
           <div className="steps-grid">
             <div className="step-card">
               <div className="step-number">1</div>
-              <h3>📝 Daftar</h3>
+              <h3>Daftar</h3>
               <p>Buat akun dengan data diri Anda yang lengkap. Hanya perlu 2 menit.</p>
             </div>
             <div className="step-card">
               <div className="step-number">2</div>
-              <h3>🔐 Login</h3>
+              <h3>Login</h3>
               <p>Masuk ke akun Anda dengan username dan password yang aman.</p>
             </div>
             <div className="step-card">
               <div className="step-number">3</div>
-              <h3>💪 Isi Data</h3>
+              <h3>Isi Data</h3>
               <p>Input data kesehatan jantung Anda dengan form yang user-friendly.</p>
             </div>
             <div className="step-card">
               <div className="step-number">4</div>
-              <h3>🤖 Analisis</h3>
+              <h3>Analisis</h3>
               <p>AI kami menganalisis data Anda dengan akurasi tinggi.</p>
             </div>
             <div className="step-card">
               <div className="step-number">5</div>
-              <h3>📊 Hasil</h3>
+              <h3>Hasil</h3>
               <p>Dapatkan hasil prediksi dengan probabilitas yang akurat.</p>
             </div>
           </div>
@@ -217,22 +197,7 @@ export const LandingPage = () => {
             <div className="benefit-card">
               <div className="benefit-icon">⚡</div>
               <h3>Hasil Instan</h3>
-              <p>Dapatkan hasil prediksi dalam waktu kurang dari 2 detik</p>
-            </div>
-            <div className="benefit-card">
-              <div className="benefit-icon">🔒</div>
-              <h3>Privasi Terjamin</h3>
-              <p>Data Anda dienkripsi dan hanya digunakan untuk prediksi</p>
-            </div>
-            <div className="benefit-card">
-              <div className="benefit-icon">�</div>
-              <h3>Akses Dimana Saja</h3>
-              <p>Responsif di semua perangkat - desktop, tablet, dan mobile</p>
-            </div>
-            <div className="benefit-card">
-              <div className="benefit-icon">�</div>
-              <h3>Mudah Digunakan</h3>
-              <p>Interface yang intuitif dan user-friendly untuk semua usia</p>
+              <p>Dapatkan hasil prediksi dalam waktu kurang dari 5 detik</p>
             </div>
             <div className="benefit-card">
               <div className="benefit-icon">👨‍⚕️</div>
@@ -243,70 +208,43 @@ export const LandingPage = () => {
         </div>
       </section>
 
-      {/* Privasi Section */}
-      <section id="privasi" className="privacy-section">
-        <div className="container">
-          <div className="section-header">
-            <h2 className="section-title">Privasi & Keamanan</h2>
-            <p className="section-subtitle">Komitmen kami terhadap data Anda</p>
-          </div>
-          <div className="privacy-content">
-            <div className="privacy-card">
-              <h3>🔐 Data Anda Aman</h3>
-              <ul className="privacy-list">
-                <li>✅ Enkripsi SSL/TLS untuk semua komunikasi</li>
-                <li>✅ Data tidak disimpan untuk keperluan lain</li>
-                <li>✅ Hanya digunakan untuk prediksi kesehatan Anda</li>
-                <li>✅ Sesuai dengan standar privasi internasional</li>
-                <li>✅ Tidak dibagikan kepada pihak ketiga</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* FAQ Section */}
-      <section id="faq" className="faq-section">
-        <div className="container">
-          <div className="section-header">
-            <h2 className="section-title">Pertanyaan Umum</h2>
-            <p className="section-subtitle">Jawaban untuk pertanyaan Anda</p>
-          </div>
-          <div className="faq-grid">
-            <div className="faq-card">
-              <h4>❓ Apakah Hearty menggantikan dokter?</h4>
-              <p>Tidak. Hearty adalah alat bantu prediksi saja. Selalu konsultasikan hasil dengan dokter profesional untuk diagnosis lengkap.</p>
-            </div>
-            <div className="faq-card">
-              <h4>❓ Berapa akurasi Hearty?</h4>
-              <p>Hearty memiliki akurasi hingga 95% berdasarkan dataset medis yang telah teruji secara klinis.</p>
-            </div>
-            <div className="faq-card">
-              <h4>❓ Apakah data saya aman?</h4>
-              <p>Ya. Semua data dienkripsi dan hanya digunakan untuk prediksi. Kami tidak menyimpan atau membagikan data Anda.</p>
-            </div>
-            <div className="faq-card">
-              <h4>❓ Berapa biaya penggunaan Hearty?</h4>
-              <p>Gratis! Anda dapat melakukan prediksi sebanyak yang Anda inginkan tanpa biaya apapun.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Disclaimer Section */}
       <section className="disclaimer-section">
         <div className="container">
-          <div className="disclaimer-content">
-            <h3>⚠️ Penting: Disclaimer Kesehatan</h3>
-            <p>
-              <strong>Hearty adalah alat prediksi berbasis AI dan BUKAN pengganti konsultasi medis profesional.</strong>
+          <div className="disclaimer-card">
+            <div className="disclaimer-header">
+              {/* Ikon Alert SVG Professional */}
+              <svg className="disclaimer-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+              <h3>Pemberitahuan & Penafian Medis</h3>
+            </div>
+            
+            <p className="disclaimer-main-text">
+              Platform Hearty dikembangkan menggunakan teknologi Kecerdasan Buatan (AI) untuk tujuan skrining awal dan edukasi. 
+              <strong>Hasil prediksi sistem ini BUKAN diagnosis medis resmi.</strong>
             </p>
-            <ul className="disclaimer-list">
-              <li>Hasil prediksi adalah estimasi berdasarkan data yang Anda inputkan</li>
-              <li>Jika hasil menunjukkan "Berisiko", segera konsultasikan dengan tenaga medis profesional</li>
-              <li>Selalu diskusikan hasil prediksi dengan dokter sebelum mengambil keputusan kesehatan</li>
-              <li>Kami tidak bertanggung jawab atas keputusan medis yang diambil berdasarkan hasil prediksi</li>
-            </ul>
+
+            <div className="disclaimer-grid">
+              <div className="disclaimer-item">
+                <div className="dot-indicator"></div>
+                <p>Hasil analisis hanyalah estimasi statistik berdasarkan data yang Anda masukkan.</p>
+              </div>
+              <div className="disclaimer-item">
+                <div className="dot-indicator"></div>
+                <p>Hearty tidak menggantikan peran dokter, diagnosis klinis, atau pengujian laboratorium.</p>
+              </div>
+              <div className="disclaimer-item">
+                <div className="dot-indicator"></div>
+                <p>Jika hasil menunjukkan risiko tinggi, segera jadwalkan konsultasi dengan kardiolog.</p>
+              </div>
+              <div className="disclaimer-item">
+                <div className="dot-indicator"></div>
+                <p>Pengembang tidak bertanggung jawab atas keputusan medis mandiri yang diambil pengguna.</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -315,9 +253,9 @@ export const LandingPage = () => {
       <section className="cta-section">
         <div className="container">
           <h2 className="cta-title">Siap Menjaga Kesehatan Jantungmu?</h2>
-          <p className="cta-subtitle">Prediksi risiko Anda sekarang dan dapatkan hasil dalam 2 menit</p>
+          <p className="cta-subtitle">Prediksi risiko Anda sekarang dan dapatkan hasil dalam 5 detik</p>
           <button className="btn-primary btn-large" onClick={handleStartPrediction}>
-            🚀 Mulai Sekarang - Gratis!
+            Mulai Sekarang - Gratis!
           </button>
         </div>
       </section>
@@ -335,7 +273,6 @@ export const LandingPage = () => {
               <li><a href="#cara-kerja" onClick={(e) => { e.preventDefault(); scrollToSection('cara-kerja'); }}>Cara Kerja</a></li>
               <li><a href="#manfaat" onClick={(e) => { e.preventDefault(); scrollToSection('manfaat'); }}>Manfaat</a></li>
               <li><a href="#privasi" onClick={(e) => { e.preventDefault(); scrollToSection('privasi'); }}>Privasi</a></li>
-              <li><a href="#faq" onClick={(e) => { e.preventDefault(); scrollToSection('faq'); }}>FAQ</a></li>
             </ul>
           </div>
           <div className="footer-section">
@@ -348,8 +285,8 @@ export const LandingPage = () => {
           <div className="footer-section">
             <h4>Hubungi Kami</h4>
             <ul>
-              <li>📧 Email: info@hearty.app</li>
-              <li>📱 Support: 24/7 Available</li>
+              <li>Email: info@hearty.app</li>
+              <li>Support: 24/7 Available</li>
             </ul>
           </div>
         </div>
