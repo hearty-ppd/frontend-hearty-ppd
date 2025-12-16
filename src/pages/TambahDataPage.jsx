@@ -203,6 +203,7 @@ export const TambahDataPage = () => {
             <div className="form-row">
               <div className="form-group">
                 <label htmlFor="resting_bp_s">Tekanan Darah (mmHg)</label>
+                <p className='mbottom'>Angka tekanan darah</p>
                 <input
                   id="resting_bp_s"
                   type="number"
@@ -218,6 +219,7 @@ export const TambahDataPage = () => {
 
               <div className="form-group">
                 <label htmlFor="cholesterol">Kolesterol (mg/dL)</label>
+                <p className='mbottom'>Jumlah kolesterol dalam darah</p>
                 <input
                   id="cholesterol"
                   type="number"
@@ -235,6 +237,7 @@ export const TambahDataPage = () => {
             <div className="form-row">
               <div className="form-group">
                 <label htmlFor="max_heart_rate">Max Heart Rate (bpm)</label>
+                <p className='mbottom'>Detak jantung tertinggi saat beraktivitas</p>
                 <input
                   id="max_heart_rate"
                   type="number"
@@ -250,6 +253,7 @@ export const TambahDataPage = () => {
 
               <div className="form-group">
                 <label htmlFor="oldpeak">Oldpeak</label>
+                <p className='mbottom'>Indikator perubahan gelombang EKG istrahat dan beraktivitas</p>
                 <input
                   id="oldpeak"
                   type="number"
@@ -272,21 +276,23 @@ export const TambahDataPage = () => {
             <div className="form-row">
               <div className="form-group">
                 <label htmlFor="chest_pain">Jenis Nyeri Dada</label>
+                <p className='mbottom'>Tipe nyeri dada yang dirasakan</p>
                 <select
                   id="chest_pain"
                   {...register('chest pain type', { required: 'Jenis nyeri dada diperlukan' })}
                 >
                   <option value="">Pilih jenis nyeri dada</option>
-                  <option value="0">Typical Angina</option>
-                  <option value="1">Atypical Angina</option>
-                  <option value="2">Non-anginal Pain</option>
-                  <option value="3">Asymptomatic</option>
+                  <option value="1">Typical Angina</option>
+                  <option value="2">Atypical Angina</option>
+                  <option value="3">Non-anginal Pain</option>
+                  <option value="4">Asymptomatic</option>
                 </select>
                 {errors['chest pain type'] && <span className="error-text">{errors['chest pain type'].message}</span>}
               </div>
 
               <div className="form-group">
                 <label htmlFor="exercise_angina">Exercise Angina</label>
+                <p className='mbottom'>Apakah nyeri dada muncul saat beraktivitas berat</p>
                 <select
                   id="exercise_angina"
                   {...register('exercise angina', { required: 'Exercise angina diperlukan' })}
@@ -306,21 +312,21 @@ export const TambahDataPage = () => {
             <div className="form-row">
               <div className="form-group">
                 <label htmlFor="fasting_blood">Fasting Blood Sugar (mg/dL)</label>
-                <input
+                <p className='mbottom'>Kadar gula darah setelah tidak makan/minum</p>
+                <select
                   id="fasting_blood"
-                  type="number"
-                  placeholder="Contoh: 110"
-                  min="0"
-                  {...register('fasting blood sugar', {
-                    required: 'Fasting blood sugar diperlukan',
-                    min: { value: 0, message: 'Nilai tidak valid' }
-                  })}
-                />
+                  {...register('fasting blood sugar', { required: 'Fasting blood sugar diperlukan' })}
+                >
+                  <option value="">Pilih hasil Fasting Blood Sugar</option>
+                  <option value="0">≤ 120 mg/dL</option>
+                  <option value="1">&gt; 120 mg/dL</option>
+                </select>
                 {errors['fasting blood sugar'] && <span className="error-text">{errors['fasting blood sugar'].message}</span>}
               </div>
 
               <div className="form-group">
                 <label htmlFor="resting_ecg">Resting ECG</label>
+                <p className='mbottom'>Hasil rekaman jantung saat istirahat</p>
                 <select
                   id="resting_ecg"
                   {...register('resting ecg', { required: 'Resting ECG diperlukan' })}
@@ -337,14 +343,15 @@ export const TambahDataPage = () => {
             <div className="form-row">
               <div className="form-group">
                 <label htmlFor="st_slope">ST Slope</label>
+                <p className='mbottom'>Bentuk garis EKG setelah aktivitas</p>
                 <select
                   id="st_slope"
                   {...register('ST slope', { required: 'ST slope diperlukan' })}
                 >
                   <option value="">Pilih ST slope</option>
-                  <option value="0">Upsloping</option>
-                  <option value="1">Flat</option>
-                  <option value="2">Downsloping</option>
+                  <option value="1">Upsloping</option>
+                  <option value="2">Flat</option>
+                  <option value="3">Downsloping</option>
                 </select>
                 {errors['ST slope'] && <span className="error-text">{errors['ST slope'].message}</span>}
               </div>

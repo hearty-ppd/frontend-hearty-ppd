@@ -522,133 +522,99 @@
   line-height: 1.6;
 }
 
-/* ==================== PRIVACY SECTION ==================== */
-.privacy-section {
+/* ==================== DISCLAIMER SECTION ==================== */
+.disclaimer-section {
   padding: 80px 0;
   background: white;
 }
 
-.privacy-content {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 30px;
-  max-width: 700px;
+.disclaimer-card {
+  max-width: 900px;
   margin: 0 auto;
-}
-
-.privacy-card {
   background: linear-gradient(135deg, #f5e9e1 0%, #fcd3cf 100%);
+  border-radius: 12px;
   padding: 40px;
-  border-radius: 12px;
-  border-left: 5px solid var(--primary);
-}
-
-.privacy-card h3 {
-  font-size: 1.3rem;
-  color: var(--dark);
-  margin: 0 0 20px 0;
-  font-weight: 600;
-}
-
-.privacy-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.privacy-list li {
-  color: var(--dark);
-  font-size: 0.95rem;
-  line-height: 1.5;
-  padding-left: 0;
-}
-
-/* ==================== FAQ SECTION ==================== */
-.faq-section {
-  padding: 80px 0;
-  background: linear-gradient(135deg, #f5e9e1 0%, #fcd3cf 100%);
-}
-
-.faq-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 25px;
-}
-
-.faq-card {
-  background: white;
-  padding: 30px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 15px rgba(254, 119, 113, 0.1);
   transition: all 0.3s ease;
 }
 
-.faq-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 12px 30px rgba(254, 119, 113, 0.12);
+.disclaimer-card:hover {
+  box-shadow: 0 8px 30px rgba(254, 119, 113, 0.15);
+  transform: translateY(-4px);
 }
 
-.faq-card h4 {
+.disclaimer-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid rgba(254, 119, 113, 0.2);
+}
+
+.disclaimer-icon {
+  color: var(--primary);
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.disclaimer-header h3 {
+  font-size: 1.4rem;
+  color: var(--dark);
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.disclaimer-main-text {
   font-size: 1rem;
   color: var(--dark);
-  margin: 0 0 15px 0;
-  font-weight: 600;
-  line-height: 1.5;
+  line-height: 1.7;
+  margin-bottom: 30px;
 }
 
-.faq-card p {
-  font-size: 0.9rem;
-  color: var(--gray);
-  margin: 0;
-  line-height: 1.6;
-}
-
-/* ==================== DISCLAIMER SECTION ==================== */
-.disclaimer-section {
-  padding: 70px 0;
-  background: linear-gradient(135deg, #dca2a1 0%, #e18280 100%);
-}
-
-.disclaimer-content {
-  max-width: 700px;
-  margin: 0 auto;
-  background: rgba(255, 255, 255, 0.97);
-  padding: 40px;
-  border-radius: 12px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
-}
-
-.disclaimer-content h3 {
-  font-size: 1.3rem;
-  color: #d32f2f;
-  margin: 0 0 15px 0;
+.disclaimer-main-text strong {
+  color: var(--primary);
   font-weight: 600;
 }
 
-.disclaimer-content > p {
-  color: var(--dark);
-  margin: 0 0 20px 0;
-  line-height: 1.6;
-  font-size: 0.95rem;
+/* Grid Layout untuk poin-poin */
+.disclaimer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
 }
 
-.disclaimer-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+.disclaimer-item {
   display: flex;
-  flex-direction: column;
   gap: 12px;
+  align-items: flex-start;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.6);
+  transition: all 0.3s ease;
 }
 
-.disclaimer-list li {
-  color: var(--dark);
+.disclaimer-item:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+  transform: translateX(4px);
+}
+
+.dot-indicator {
+  width: 8px;
+  height: 8px;
+  background-color: var(--primary);
+  border-radius: 50%;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.disclaimer-item p {
+  margin: 0;
   font-size: 0.9rem;
+  color: var(--dark);
   line-height: 1.5;
-  padding-left: 0;
 }
 
 /* ==================== CTA SECTION ==================== */
@@ -836,8 +802,18 @@
 
   .step-card,
   .benefit-card,
-  .faq-card {
+  .faq-card,
+  .disclaimer-card {
     padding: 25px 20px;
+  }
+
+  .disclaimer-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .disclaimer-header h3 {
+    font-size: 1.2rem;
   }
 
   .cta-title {
